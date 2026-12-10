@@ -4,4 +4,4 @@ My current work, selected projects and new repositories live at **[github.com/Sv
 
 The repositories left here are older learning projects (2018-2023) kept for history.
 
-Portfolio: [sviatdev.com](https://sviatdev.com) | LinkedIn: [sviatoslavklymenko](https://www.linkedin.com/in/sviatoslavklymenko)
+Portfolio: [sviatdev.com](https://sviatdev.com) | LinkedIn: [sviatoslav-klymenko](https://www.linkedin.com/in/sviatoslav-klymenko/)
